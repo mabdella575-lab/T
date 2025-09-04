@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>عبير الخلود — موقع عطور فاخرة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="mark"></span> عبير الخلود</div>
+      <nav class="menu">
+        <a href="#advisor">المستشار الذكي</a>
+        <a href="#product">المنتج</a>
+        <a href="#checkout">الدفع</a>
+      </nav>
+      <div class="cart-row">
+        <button class="btn" id="toCheckout">اتمام الطلب</button>
+        <div class="cart-icon" id="cartIcon" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 12.39A2 2 0 0 0 9.61 15h8.78a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="halo"></div>
+      <div class="hero-grid">
+        <div>
+          <h1 class="title">عبير الخلود — عطور نادرة، فخامة تدوم</h1>
+          <p class="lead">تجربة تسوّق ساحرة بلمسات ذهبية وأنيميشن ناعمة. اختَر إحساسك، واكتشف عطورًا صُمّمت لتُشبهك.</p>
+          <div class="spacer"></div>
+          <a class="btn" href="#advisor">ابدأ رحلتك العِطرية</a>
+        </div>
+        <div class="card">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px">
+            <div>
+              <div class="muted">لمسات بصرية</div>
+              <div>خلفيات تتبدّل بذوقك، وإطلالة 360° للزجاجة.</div>
+            </div>
+            <div>
+              <div class="muted">تجربة متكاملة</div>
+              <div>من اختيار العطر إلى الدفع الملكي بخطوة واحدة.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.1 Perfume Advisor -->
+    <section id="advisor" class="section advisor container card">
+      <div class="advisor-bg" id="advisorBg"></div>
+      <h2>المستشار العِطري الذكي</h2>
+      <p class="muted">نبدأ بأسئلة بسيطة لنقترح 3 عطور فقط — بدقّة وذوق.</p>
+
+      <div class="step active" data-step="1">
+        <h3>١) إيه الإحساس اللي بتدور عليه النهاردة؟</h3>
+        <div class="choices" id="moodChoices"></div>
+      </div>
+
+      <div class="step" data-step="2">
+        <h3>٢) نوع الروائح المفضّل؟</h3>
+        <div class="choices" id="toneChoices"></div>
+      </div>
+
+      <div class="step" data-step="3">
+        <h3>٣) وقت الاستخدام؟</h3>
+        <div class="choices" id="timeChoices"></div>
+      </div>
+
+      <div class="results" id="advisorResults"></div>
+    </section>
+
+    <!-- 2.2 Product Page -->
+    <section id="product" class="section container">
+      <h2>زجاجة عطر — عرض 360° وتفاصيل المكونات</h2>
+      <div class="product">
+        <div class="viewer card" id="viewer">
+          <div class="bottle" id="bottle">
+            <div class="obj" id="obj">
+              <div class="cap"></div>
+              <div class="label">Abeer Elite</div>
+            </div>
+          </div>
+          <div class="drag-hint">اسحب يمين/يسار للدوران 360°</div>
+        </div>
+        <div>
+          <h3>خريطة المكونات</h3>
+          <p class="muted">مرّر على أي مكوّن لرؤية بطاقة صغيرة وتفاعل الخلفية.</p>
+          <div class="notes">
+            <div class="note-col">
+              <h5>Top</h5>
+              <div class="note">برغموت
+                <div class="tooltip">سِطْعَة حمضية مُنعشة تفتتح العطر.</div>
+              </div>
+              <div class="note">يوسفي
+                <div class="tooltip">لمسة فاكهية حلوة تُوازن الحمضيات.</div>
+              </div>
+            </div>
+            <div class="note-col">
+              <h5>Heart</h5>
+              <div class="note">ياسمين سامباك
+                <div class="tooltip">أنوثة مخملية تزيد العمق والرقة.</div>
+              </div>
+              <div class="note">ورد طائفي
+                <div class="tooltip">نفحة عربية أصيلة تُثري القلب.</div>
+              </div>
+            </div>
+            <div class="note-col">
+              <h5>Base</h5>
+              <div class="note">عود
+                <div class="tooltip">دفء شرقي فاخر يدوم لساعات.</div>
+              </div>
+              <div class="note">عنبر وفانيلا
+                <div class="tooltip">حلاوة أنيقة وتثبيت رائع للأثر.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-row">
+            <div class="price">2,490 EGP</div>
+            <button class="btn" id="addToCart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.3 Royal Checkout -->
+    <section id="checkout" class="section container card">
+      <h2>الدفع الملكي — خطوة واحدة</h2>
+      <div class="checkout">
+        <div class="split">
+          <form id="payForm">
+            <div class="row">
+              <div class="field"><div class="label">الاسم الكامل</div><input required id="name" placeholder="محمد عبد الله" /></div>
+              <div class="field"><div class="label">البريد الإلكتروني <span id="emailState" class="valid">✔</span><span id="emailStateX" class="invalid">✖</span></div><input required id="email" placeholder="name@example.com" inputmode="email" /></div>
+            </div>
+            <div class="field"><div class="label">العنوان</div><input required id="address" placeholder="شارع: …، المدينة: …" /></div>
+            <div class="row">
+              <div class="field"><div class="label">الهاتف <span id="phoneState" class="valid">✔</span><span id="phoneStateX" class="invalid">✖</span></div><input required id="phone" placeholder="01XXXXXXXXX" inputmode="tel" /></div>
+              <div class="field"><div class="label">البلد</div>
+                <select id="country" required>
+                  <option value="" disabled selected>اختر البلد</option>
+                  <option>مصر</option>
+                  <option>السعودية</option>
+                  <option>الإمارات</option>
+                  <option>الكويت</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field card-box">
+              <div class="label">رقم البطاقة</div>
+              <input id="card" placeholder="#### #### #### ####" inputmode="numeric" maxlength="19" />
+              <div class="brand" id="brand"></div>
+            </div>
+            <div class="row">
+              <div class="field"><div class="label">تاريخ الانتهاء</div><input id="exp" placeholder="MM/YY" maxlength="5" inputmode="numeric" /></div>
+              <div class="field"><div class="label">CVV</div><input id="cvv" placeholder="***" maxlength="4" inputmode="numeric" /></div>
+            </div>
+
+            <div class="spacer"></div>
+            <button class="btn" type="submit">ادفع الآن</button>
+          </form>
+          <div class="thankyou" id="thankyou">
+            <h3>شكرًا لثقتك ✨</h3>
+            <p class="muted">تمت العملية بنجاح. سنرسل تأكيدًا إلى بريدك.</p>
+          </div>
+        </div>
+
+        <aside class="split summary">
+          <div class="big">
+            <div style="text-align:center">
+              <div style="font-size:18px; color:var(--muted)">ملخص الطلب</div>
+              <div style="font-size:28px; margin-top:6px">Abeer Elite — 100ml</div>
+              <div class="spacer"></div>
+              <div>السعر: <strong>2,490 EGP</strong></div>
+            </div>
+          </div>
+          <div class="spacer"></div>
+          <div class="row">
+            <div>التوصيل: <strong>مجاني</strong></div>
+            <div style="text-align:end">الإجمالي: <strong>2,490 EGP</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+  
+</body>
+</html>
